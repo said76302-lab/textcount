@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string-array name="count_options">
+        <item>Words</item>
+        <item>Letters</item>
+        <item>Numbers</item>
+        <item>Symbols</item>
+    </string-array>
 </resources>
